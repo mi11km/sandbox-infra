@@ -1,0 +1,15 @@
+pre-commit:
+  parallel: true
+  commands:
+    terraform-fmt:
+      glob: "terraform/**/*.tf"
+      run: eval "$(mise activate bash)" && terraform fmt -recursive {staged_files}
+    yamlfmt:
+      glob: "*.{yml,yaml}"
+      run: eval "$(mise activate bash)" && yamlfmt {staged_files}
+commit-msg:
+  commands:
+    # Validate commit messages
+    # https://evilmartians.github.io/lefthook/examples/commitlint.html
+    commitlint:
+      run: bunx commitlint --edit {1}

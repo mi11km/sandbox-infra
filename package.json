@@ -1,0 +1,15 @@
+{
+  "name": "sandbox-infra",
+  "version": "0.0.1",
+  "description": "Sandbox infrastructure for testing and development purposes",
+  "private": "true",
+  "scripts": {},
+  "devDependencies": {
+    "@commitlint/cli": "^19.8.1",
+    "@commitlint/config-conventional": "^19.8.1",
+    "lefthook": "^1.12.2"
+  },
+  "engines": {
+    "bun": ">=1.2.19"
+  }
+}

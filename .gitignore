@@ -1,0 +1,8 @@
+### Jetbrains
+.idea/
+
+### VSCode
+.vscode/
+
+### Bun
+node_modules/
